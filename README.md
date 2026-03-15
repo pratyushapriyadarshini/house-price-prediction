@@ -1,5 +1,13 @@
 # House Price Prediction
 
+A simple Machine Learning project that predicts house prices based on area and number of bedrooms using Linear Regression.
+
+## Features
+- Linear Regression model
+- CSV dataset processing
+- User input prediction
+- Built with Python and Scikit-learn
+
 This project predicts house prices using a Machine Learning model.
 
 ## Technologies Used
